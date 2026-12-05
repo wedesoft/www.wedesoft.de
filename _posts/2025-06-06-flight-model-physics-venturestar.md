@@ -322,7 +322,7 @@ N
 \cdot
 \begin{pmatrix}
 \frac{b}{2} & 0 & 0 \\
-0 & c & 0 \\
+0 & \bar{c} & 0 \\
 0 & 0 & \frac{b}{2}
 \end{pmatrix}
 \cdot
@@ -336,7 +336,7 @@ C_{n_p} & C_{n_q} & C_{n_r}
 \cdot
 \begin{pmatrix}
 p\,\frac{b}{2} \\
-q\,c \\
+q\,\bar{c} \\
 r\,\frac{b}{2}
 \end{pmatrix}
 {:/}
@@ -359,6 +359,14 @@ $C_{L_q}$ &  4.2624\\\bottomrule
 \end{tabular}
 {% endlatex %}
 The last (10th) value in the table *CLq* is the change in the lift coefficient due to the pitch rate q.
+
+The increase of C_L due do *CLq* is
+
+\\[
+C_{L_q} \frac{\bar{c}}{V} q.
+\\]
+
+where here *q* denotes the pitch rate.
 
 ## Next steps
 
