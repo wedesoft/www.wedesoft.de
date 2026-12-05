@@ -321,9 +321,9 @@ N
 \cfrac{1}{2}\,\rho\,V^2\,S
 \cdot
 \begin{pmatrix}
-b & 0 & 0 \\
+\frac{b}{2} & 0 & 0 \\
 0 & c & 0 \\
-0 & 0 & b
+0 & 0 & \frac{b}{2}
 \end{pmatrix}
 \cdot
 \begin{pmatrix}
@@ -332,12 +332,12 @@ C_{m_p} & C_{m_q} & C_{m_r} \\
 C_{n_p} & C_{n_q} & C_{n_r}
 \end{pmatrix}
 \cdot
-\cfrac{1}{2\,V}
+\cfrac{1}{V}
 \cdot
 \begin{pmatrix}
-p\,b \\
+p\,\frac{b}{2} \\
 q\,c \\
-r\,b
+r\,\frac{b}{2}
 \end{pmatrix}
 {:/}
 \\]
