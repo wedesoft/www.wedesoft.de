@@ -360,7 +360,7 @@ $C_{L_q}$ &  4.2624\\\bottomrule
 {% endlatex %}
 The last (10th) value in the table *CLq* is the change in the lift coefficient due to the pitch rate q.
 
-The increase of C_L due do *CLq* is
+The increase of the lift coefficient C_L due do *CLq* is
 
 \\[
 C_{L_q} \frac{\bar{c}}{V} q.
